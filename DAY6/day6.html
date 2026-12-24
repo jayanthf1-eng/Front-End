@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* div p{
+            border: 1px solid red;
+        }
+        div>p{
+            background:yellow;
+        }
+        p{
+            background: blue;
+            width: 50%;
+            height: 300px;
+            margin: 40px;
+            padding: 40px;
+        }
+        span{
+            background: red;
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            padding: 20px;
+            display: inline-block;
+        }
+        p{
+            color:white;
+            text-align: center;
+            text-align: right;
+            text-align: left;
+            letter-spacing: 10px;
+            word-spacing: 10px;
+            line-height: 1.5;
+            box-shadow: 0px 10px 2px black;
+            font-size: 1.3rem;
+            font-family: cursive;
+            font-weight: 900;
+        }
+        h3{
+            text-shadow: 10px 5px 1px red;
+        }
+        h4{
+            text-shadow: 1px 1px 1px green;
+        } */
+        .card img{
+            width: 200px;
+            height: 100px;
+        }
+        .parent{
+            text-align: center;
+        }
+        .card{
+            background: lightcoral;
+            width: 30%;
+            display: inline-block;
+            padding: 10px;
+            margin: 10px;
+            box-shadow: 0px 0px 8px 1px black;
+            transition: all 0.5s;
+        }
+        .card:hover{
+            background: seagreen;
+            color: white;
+            transform: translate(-20px,-20px);
+            transform: rotate(10deg);
+            transform: scale(1.1);
+        }
+        .container{
+            background: lightsalmon;
+            height: 500px;
+            background-image: ;
+        }
+    </style>
+</head>
+<body>
+    <!-- 
+    combinators
+    it is used to target the html element based on the relation
+    1) descendent selector
+    it is denoted space
+    it will select all the childs
+
+    2) child selector
+    it is denoted by > symbol
+    it will select only direct child
+
+    inline block inline-block
+
+    block
+    complete space
+    it will take all the properties
+
+    inline
+    necessary space
+    we cannot apply width,height and margin top and bottom
+
+    inline-block
+    it will behave like a inline but takes properties like block level
+
+    text properties
+
+    text-align: center;
+    text-align: right;
+    text-align: left;
+
+    spacing
+    letter-spacing:10px;
+    word-spacing:10px;
+    line-height:1.5;
+
+    text-shadow:horizontaloffset verticaloffset blurradius color;
+
+    font properties
+    font-size:1.3rem;
+    font-family:cursive;
+    font-weight: 300 - 900;
+
+
+    background properties
+    hover
+    transitions -->
+
+    <!-- <div>
+        <p>paragraph1 - child</p>
+        <h1>
+            <p>paragraph2 - subchild</p>
+        </h1>
+    </div>
+    <p>
+        Lorem ipsum <span>dolor</span> sit amet, consectetur adipisicing elit. Consectetur quisquam nesciunt quod reiciendis ipsam explicabo mollitia dicta non suscipit nisi cum officiis neque provident, unde magnam ipsum animi maiores sequi?
+    </p>
+    <p>
+        content
+    </p>
+
+    <h3>heading 3</h3>
+    <h4>heading 4</h4> -->
+
+    <div class="parent">
+        <div class="card">
+            <div><img src="https://nitratine.net/posts/how-to-serve-a-react-app-from-a-python-server/feature.png" alt=""></div>
+            <h1>Python FullStack</h1>
+            <p>Explore Python and React</p>
+            <button>view details</button>
+        </div>
+    </div>
+    <div class="parent">
+        <div class="card">
+            <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7G-lN41iV3LCqkaakVP41Z4sPRnGPzcH4zZfNeBjsdMGEAjthDV0UaFB3&s=10" alt=""></div>
+            <h1>Java FullStack</h1>
+            <p>Explore Java and React</p>
+            <button>view details</button>
+        </div>
+    </div>
+    <div class="parent">
+        <div class="card">
+            <div><img src="https://digital-dividend.com/wp-content/uploads/2023/06/MERN-Stack-Development-Company.webp" alt=""></div>
+            <h1>Mern Stack</h1>
+            <p>Explore NodeJS and React</p>
+            <button>view details</button>
+        </div>
+    </div>
+</body>
+</html>
